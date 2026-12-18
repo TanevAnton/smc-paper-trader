@@ -443,6 +443,15 @@
       "action": "hold",
       "paper_equity": 8953.77,
       "buyhold_equity": 8500.65
+    },
+    {
+      "date": "2026-12-18",
+      "last_bar": "2026-12-17",
+      "exposure_next": 0.0,
+      "rules_up": "0/8",
+      "action": "hold",
+      "paper_equity": 8955.29,
+      "buyhold_equity": 8874.19
     }
   ]
 }

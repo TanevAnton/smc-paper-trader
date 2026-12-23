@@ -470,6 +470,15 @@
       "action": "buy 3% at next open",
       "paper_equity": 8956.31,
       "buyhold_equity": 9033.38
+    },
+    {
+      "date": "2026-12-23",
+      "last_bar": "2026-12-22",
+      "exposure_next": 0.082,
+      "rules_up": "1/8",
+      "action": "sell 12% at next open",
+      "paper_equity": 8937.35,
+      "buyhold_equity": 8913.68
     }
   ]
 }

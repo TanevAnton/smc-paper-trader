@@ -2,7 +2,7 @@
 
 - **Strategy:** v3 regime core: 8 trend rules + 20% vol target, cap 1.0x
 - **Go-live:** 2026-10-12  (decide at close, act at next open)
-- **Latest:** 2026-12-23 close 27,865.04 — paper $8,945.80 vs buy & hold $9,022.73
+- **Latest:** 2026-12-24 close 28,003.51 — paper $8,953.02 vs buy & hold $9,067.57
 
 | Date | Last bar | Rules up | Exposure next | Action | Paper equity | Buy & hold |
 |---|---|---|---|---|---|---|
@@ -60,5 +60,6 @@
 | 2026-12-22 | 2026-12-21 | 3/8 | 20% | buy 3% at next open | $8,956.31 | $9,033.38 |
 | 2026-12-23 | 2026-12-22 | 1/8 | 8% | sell 12% at next open | $8,937.35 | $8,913.68 |
 | 2026-12-24 | 2026-12-23 | 3/8 | 26% | buy 17% at next open | $8,945.80 | $9,022.73 |
+| 2026-12-25 | 2026-12-24 | 3/8 | 26% | hold | $8,953.02 | $9,067.57 |
 
 _Paper trading only — not financial advice._

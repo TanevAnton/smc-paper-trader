@@ -524,6 +524,15 @@
       "action": "sell 9% at next open",
       "paper_equity": 8934.65,
       "buyhold_equity": 8987.35
+    },
+    {
+      "date": "2026-12-31",
+      "last_bar": "2026-12-30",
+      "exposure_next": 0.091,
+      "rules_up": "1/8",
+      "action": "sell 9% at next open",
+      "paper_equity": 8926.18,
+      "buyhold_equity": 8922.4
     }
   ]
 }
